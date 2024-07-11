@@ -7,7 +7,7 @@ As of version 1.2.0, a config option called `emf_model_modifiers` was introduced
         * A model modifier, in string JSON format (all quotation marks surrounding fields in this string JSON must be prefixed by a `\`).
             * `part_modifiers`: A map of part paths to part modifiers. Entries are comma-separated.
                 * An entry made of a mapping of a part path to a part modifier.
-                    * A part path. Either a root part, or a path from a root part down to a descendant part, with each part separated by `#`.
+                    * A part path. Either a root part, or a path from a root part down to a descendant part, with each part separated by `#`. Note that parts added through EMF must be prefixed with `EMF_`.
                     * A part modifier.
                         * `offset_position`: Optional. An array of floats to offset a part's x, y and z positions.
                             * A value to offset the part's x position by.
