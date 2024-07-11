@@ -3,7 +3,7 @@ As of version 1.2.0, a config option called `emf_model_modifiers` was introduced
 **JSON Format:**
 * `emf_model_modifiers`: The config option. A map of entity type ids to model modifiers. Entries are comma-separated.
     * An entry made of a mapping of an Entity ID to a model modifier.
-        * An <a href="https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities" target="_blank">Entity ID</a>.
+        * An <a href="https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities" target="_blank" rel="noreferrer noopener">Entity ID</a>.
         * A model modifier, in string JSON format (all quotation marks surrounding fields in this string JSON must be prefixed by a `\`).
             * `part_modifiers`: A map of part paths to part modifiers. Entries are comma-separated.
                 * An entry made of a mapping of a part path to a part modifier.
