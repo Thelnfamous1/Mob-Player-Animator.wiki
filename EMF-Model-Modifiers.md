@@ -48,3 +48,5 @@ As of version 1.2.0, a config option called `emf_model_modifiers` was introduced
     }"
 }
 ```
+
+To validate your config option entry, use <a href="https://jsonlint.com/" target="_blank" rel="noreferrer noopener">JSONLint</a>.
