@@ -9,6 +9,8 @@ As of version 1.2.0, a config option called `emf_model_modifiers` was introduced
                 * An entry made of a mapping of a part path to a part modifier.
                     * A part path. Either a root part, or a path from a root part down to a descendant part, with each part separated by `#`. Note that parts added through EMF must be prefixed with `EMF_`.
                     * A part modifier.
+                        * _[Only in 1.3.0+]_ `animated_group`: Optional. A list of values representing the names of specific body parts used by Player Animator, any of which must be currently animated by it to allow this part modifier to be applied. Valid values are `"body"`, `"head"`, `"torso"`, `"leftArm"`, `"leftItem"`, `"rightArm"`, `"rightItem"`, `"leftLeg"`, and `"rightLeg"`.
+                            * **Note**: Instead of specifying the animated group here, you can set the `guess_emf_part_modifier_animated_groups` config value to true to allow the internal system to use a default group based on the part path.
                         * `offset_position`: Optional. An array of floats to offset a part's x, y and z positions.
                             * A value to offset the part's x position by.
                             * A value to offset the part's y position by.
